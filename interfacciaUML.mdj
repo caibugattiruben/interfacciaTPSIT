@@ -213,7 +213,7 @@
 											"top": 571,
 											"width": 415,
 											"height": 13,
-											"text": "«Constructor»+Persona(nome: String , dataDiNascita: LocalDate )",
+											"text": "«Constructor»+Persona(nome: String, a: int, m: int, g: int)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -376,7 +376,7 @@
 										"$ref": "AAAAAAGabnsnIPmbue4="
 									},
 									"name": "nome",
-									"type": "String "
+									"type": "String"
 								},
 								{
 									"_type": "UMLParameter",
@@ -384,8 +384,26 @@
 									"_parent": {
 										"$ref": "AAAAAAGabnsnIPmbue4="
 									},
-									"name": "dataDiNascita",
-									"type": "LocalDate "
+									"name": "a",
+									"type": "int"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGad3dGTfRaPx0=",
+									"_parent": {
+										"$ref": "AAAAAAGabnsnIPmbue4="
+									},
+									"name": "m",
+									"type": "int"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGad3dGTvRb+pE=",
+									"_parent": {
+										"$ref": "AAAAAAGabnsnIPmbue4="
+									},
+									"name": "g",
+									"type": "int"
 								}
 							]
 						},
@@ -442,6 +460,5 @@
 				}
 			]
 		}
-	],
-	"documentVersion": 1
+	]
 }
