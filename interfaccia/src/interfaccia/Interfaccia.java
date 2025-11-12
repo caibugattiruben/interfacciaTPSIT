@@ -43,7 +43,8 @@ public class Interfaccia {
             new Persona("GROTTELLI GABRIELE", 2008, 8, 29),
             new Persona("PAZZAGLI ANGELICA", 2008, 12, 30)
         ));
-
+        Collections.sort(Persone);
+        
         System.out.println("Persone ordinate per giorno del mese di nascita:");
         for (Persona s : Persone) {
             System.out.printf("- Nome: %s, Data di Nascita: %s%n",
