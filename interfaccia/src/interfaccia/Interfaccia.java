@@ -19,36 +19,35 @@ public class Interfaccia {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        List<Persona> persone = new ArrayList<>();
-        persone.add(new Persona("ARCALENI DANIELE", LocalDate.of(2008, 3, 9)));
-        persone.add(new Persona("BERNICCHI DAVIDE MARIA", LocalDate.of(2008, 8, 15)));
-        persone.add(new Persona("BIANCONI YURI NABIL", LocalDate.of(2009, 1, 11)));
-        persone.add(new Persona("BRACCALENTI LEONARDO", LocalDate.of(2008, 4, 24)));
-        persone.add(new Persona("CAIBUGATTI RUBEN", LocalDate.of(2009, 1, 21)));
-        persone.add(new Persona("CASTELLARI LORENZO", LocalDate.of(2008, 8, 21)));
-        persone.add(new Persona("CUCCHIARINI CESARE", LocalDate.of(2008, 9, 26)));
-        persone.add(new Persona("FICARRA GABRIELE", LocalDate.of(2008, 11, 22)));
-        persone.add(new Persona("GROTTELLI GABRIELE", LocalDate.of(2008, 8, 29)));
-        persone.add(new Persona("LLESHI ALESSANDRO", LocalDate.of(2008, 11, 8)));
-        persone.add(new Persona("LIN ELENA", LocalDate.of(2007, 10, 16)));
-        persone.add(new Persona("MIRICA DANIEL", LocalDate.of(2008, 1, 16)));
-        persone.add(new Persona("MONTEDORI RICCARDO", LocalDate.of(2008, 10, 24)));
-        persone.add(new Persona("NARDI EDOARDO", LocalDate.of(2008, 3, 17)));
-        persone.add(new Persona("ONORATI NICOLO'", LocalDate.of(2008, 7, 16)));
-        persone.add(new Persona("PASQUI FILIPPO", LocalDate.of(2008, 5, 24)));
-        persone.add(new Persona("PAOLUCCI SARA", LocalDate.of(2008, 7, 1)));
-        persone.add(new Persona("PECORELLI DAVIDE", LocalDate.of(2008, 12, 11)));
-        persone.add(new Persona("POLENZANI PIETRO", LocalDate.of(2008, 2, 23)));
-        persone.add(new Persona("RICCI DAVIDE", LocalDate.of(2008, 3, 16)));
-        persone.add(new Persona("TRIVELLA AUGUSTO", LocalDate.of(2008, 5, 6)));
+        List<Persona> Persone = new ArrayList<>(List.of(
+            new Persona("PAOLUCCI SARA", 2008, 7, 1),
+            new Persona("TRIVELLA AUGUSTO", 2008, 5, 6),
+            new Persona("LLESHI ALESSANDRO", 2008, 11, 8),
+            new Persona("ARCALENI DANIELE", 2008, 3, 9),
+            new Persona("BIANCONI YURI NABIL", 2009, 1, 11),
+            new Persona("PECORELLI DAVIDE", 2008, 12, 11),
+            new Persona("BERNICCHI DAVIDE MARIA", 2008, 8, 15),
+            new Persona("MIRICA DANIEL", 2008, 1, 16),
+            new Persona("RICCI DAVIDE", 2008, 3, 16),
+            new Persona("ONORATI NICOLO'", 2008, 7, 16),
+            new Persona("LIN ELENA", 2007, 10, 16),
+            new Persona("NARDI EDOARDO", 2008, 3, 17),
+            new Persona("CAIBUGATTI RUBEN", 2009, 1, 21),
+            new Persona("CASTELLARI LORENZO", 2008, 8, 21),
+            new Persona("FICARRA GABRIELE", 2008, 11, 22),
+            new Persona("POLENZANI PIETRO", 2008, 2, 23),
+            new Persona("BRACCALENTI LEONARDO", 2008, 4, 24),
+            new Persona("PASQUI FILIPPO", 2008, 5, 24),
+            new Persona("MONTEDORI RICCARDO", 2008, 10, 24),
+            new Persona("CUCCHIARINI CESARE", 2008, 9, 26),
+            new Persona("GROTTELLI GABRIELE", 2008, 8, 29),
+            new Persona("PAZZAGLI ANGELICA", 2008, 12, 30)
+        ));
 
-        // Ordinamento della lista
-        Collections.sort(persone);
-
-        // Stampa della lista ordinata
         System.out.println("Persone ordinate per giorno del mese di nascita:");
-        for (Persona persona : persone) {
-            System.out.println("Nome: "+persona);
+        for (Persona s : Persone) {
+            System.out.printf("- Nome: %s, Data di Nascita: %s%n",
+            s.nome, s.dataDiNascita.toString());
         }
     }
     

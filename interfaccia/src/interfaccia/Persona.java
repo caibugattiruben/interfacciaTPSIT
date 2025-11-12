@@ -12,13 +12,13 @@ import java.time.format.DateTimeFormatter;
  * @author ruben
  */
 public class Persona implements Comparable<Persona>{
-    private String nome;
-    private LocalDate dataDiNascita;
+    protected String nome;
+    protected LocalDate dataDiNascita;
     private DateTimeFormatter dataFormattata = DateTimeFormatter.ofPattern("dd-MM-yyyy");
 
-    public Persona(String nome, LocalDate dataDiNascita) {
+    public Persona(String nome, int a,int m,int g) {
         this.nome = nome;
-        this.dataDiNascita = dataDiNascita;
+        this.dataDiNascita = LocalDate.of(a,m,g);
     }
 
     @Override
